@@ -76,6 +76,10 @@ virtualworks-full-stack-development-task-4/
 
 The supplied `mock_quotes_api.py` is included so the required tests can be performed without depending on the live internet API. Start it in one terminal, then start Flask in a second terminal with `QUOTES_API` set to the practice endpoint.
 
+## Screenshot
+
+![Quote Garden application screenshot](screenshot.png)
+
 ### Start the practice API
 
 From the project root:
