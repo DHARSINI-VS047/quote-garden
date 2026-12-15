@@ -80,6 +80,14 @@ The supplied `mock_quotes_api.py` is included so the required tests can be perfo
 
 ![Quote Garden application screenshot](screenshot.png)
 
+## Live deployment
+
+Quote Garden is deployed on Render and can be opened here:
+
+**[Open the live Quote Garden website](https://quote-garden-tqeu.onrender.com/)**
+
+The free Render service uses temporary local storage. SQLite history may reset when the service restarts or is redeployed; this deployment is intended as a live demo.
+
 ### Start the practice API
 
 From the project root:
